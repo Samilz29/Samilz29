@@ -41,7 +41,7 @@
 <img src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white" />
 <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" />
 <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-<img src="https://img.shields.io/badge/Railway-131415?style=for-the-badge&logo=railway&logoColor=white" />
+<img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white" />
 <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" />
 <img src="https://img.shields.io/badge/Git-E34F26?style=for-the-badge&logo=git&logoColor=white" />
 
@@ -49,7 +49,7 @@
 
 ### Proyectos destacados
 
-* **[Mirubox](https://www.mymirubox.com/)**: plataforma Full-Stack para gestión de series y películas. SPA en Angular y API en Symfony. Despliegue en Vercel y Railway.
+* **[Mirubox](https://www.mymirubox.com/)**: plataforma Full-Stack para gestión de series y películas. SPA en Angular y API en Symfony. Despliegue en Cloudflare Pages y Render.
 * **[Proyecto Spidey](https://github.com/Samilz29/proyecto-spidey)**: diario de entrenamiento multiusuario con Java 21, Spring Boot y Angular. API REST, tests, Docker y CI.
 * **[DeporteAndo](https://deporteando.app/)**: aplicación web para organización de eventos deportivos. Interfaz en Angular/Tailwind y lógica de servidor en Laravel.
 * **[Perfumerías Belén](https://perfumeriabelen.com/)**: e-commerce completo con catálogo dinámico y pasarela de pago (Astro, Supabase, Tailwind).
@@ -57,7 +57,16 @@
 
 ---
 
+### IA aplicada
+
+- Trabajo con agentes y subagentes (Claude Code, OpenCode), MCPs y skills propias para automatizar procesos repetitivos de código.
+- Automatizo la prospección de clientes de Nidev con agentes personalizados.
+- Reviso siempre el código que generan antes de entregarlo.
+
+---
+
 ### Contacto
 <a href="https://www.linkedin.com/in/samuellozanomartinez/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
 <a href="mailto:Samilz.contacto@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
 <a href="https://www.samilozano.com/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-252525?style=for-the-badge&logo=mac-os&logoColor=white" target="_blank"></a>
+
