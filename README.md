@@ -50,7 +50,7 @@
 ### Proyectos destacados
 
 * **[Mirubox](https://www.mymirubox.com/)**: plataforma Full-Stack para gestión de series y películas. SPA en Angular y API en Symfony. Despliegue en Cloudflare Pages y Render.
-* **[Proyecto Spidey](https://github.com/Samilz29/proyecto-spidey)**: diario de entrenamiento multiusuario con Java 21, Spring Boot y Angular. API REST, tests, Docker y CI.
+* **[Proyecto Spidey](https://github.com/Samilz29/proyecto-spidey)**: diario de entrenamiento multiusuario con Java 21, Spring Boot y Angular. API REST con validación y sesiones seguras, OCR local para importar rutinas, Docker, pruebas E2E con Playwright e integración continua.
 * **[DeporteAndo](https://deporteando.app/)**: aplicación web para organización de eventos deportivos. Interfaz en Angular/Tailwind y lógica de servidor en Laravel.
 * **[Perfumerías Belén](https://perfumeriabelen.com/)**: e-commerce completo con catálogo dinámico y pasarela de pago (Astro, Supabase, Tailwind).
 * **[Puro Umami](https://puroumamicheesecake.com/)**: web comercial gastronómica optimizada para SEO local y alto rendimiento (Astro, Tailwind).
